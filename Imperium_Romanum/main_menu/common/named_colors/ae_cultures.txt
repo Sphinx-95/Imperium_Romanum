@@ -1,0 +1,42 @@
+﻿
+colors = {
+	ae_map_roman = rgb { 174 4 0 }
+	ae_map_punic = rgb { 246 255 221 }
+	ae_map_aquitani = rgb { 0 119 204 }
+	ae_map_vascones = rgb { 196 196 196 }
+	ae_map_celtiberian = rgb { 101 150 18 }
+	ae_map_gallaeci = rgb { 136 168 94 }
+	ae_map_lusitani = rgb { 54 165 91 }
+	ae_map_romano_hispanic = rgb { 242 130 55 }
+	ae_map_romano_gallic = rgb { 135 198 0 }
+	ae_map_romano_german = rgb { 204 96 46 }
+	ae_map_central_gaulish = rgb { 57 124 28 }
+	ae_map_santones = rgb { 142 165 56 }
+	ae_map_pictones = rgb { 117 229 195 }
+	ae_map_aremorii = rgb { 54 181 0 }
+	ae_map_belgae = rgb { 93 175 101 }
+	ae_map_sequani = rgb { 193 140 216 }
+	ae_map_helvetii = rgb { 28 141 216 }
+	ae_map_iberic = rgb { 206 160 107 }
+	ae_map_turdetanian = rgb { 175 129 98 }
+	ae_map_cantabri = rgb { 115 151 125 }
+	ae_map_celtici = rgb { 130 206 121 }
+	ae_map_astures = rgb { 197 211 107 }
+	#Christians
+	color_anglican = rgb { 0.125 0.439 0.11 } 
+	color_bogomilism = rgb { 0.929 0.929 0.835 }
+	color_bosnian_church = rgb { 153 117 134 }#same as in CK3
+	color_calvinist = rgb { 76 76 229 } #same as in EU4
+	color_catharism = rgb { 0.667 0.475 0.839 }
+	religion_catholic = rgb { 178 127 0 }
+	color_hussite = rgb { 244 55 9 } #same as in EU4
+	color_lollardy = rgb { 0.769 0.725 0.675 }
+	color_lutheran = rgb { 0 0 178 } #same as in EU4
+	color_miaphysite = rgb { 178 38 76 } #same as in EU4
+	color_nestorianism = rgb { 288 108 180 } #same as in CK3
+	religion_orthodox = hsv360 { 287 62 55 }
+	color_paulicianism = rgb { 216 36 144 }#same as in CK3
+	color_strigolniki = rgb { 255 252 184 }
+	religion_waldensian = rgb { 0.91 0.62 0.286 } 
+	map_greek = rgb { 0.741 0.184 0.145 }
+}

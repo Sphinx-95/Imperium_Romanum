@@ -1,0 +1,21 @@
+﻿SQR	= { #papalstates
+	color = rgb { 174 4 0 }
+
+	culture_definition = ae_roman
+	religion_definition = catholic
+
+	description_category = diplomatic
+	difficulty = 3
+
+}
+
+HIS	= { #hispania
+	color = rgb { 174 4 0 }
+
+	culture_definition = ae_roman
+	religion_definition = catholic
+
+	description_category = diplomatic
+	difficulty = 3
+
+}

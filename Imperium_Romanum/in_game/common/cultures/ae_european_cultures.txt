@@ -1,0 +1,429 @@
+﻿ae_roman = { 
+	language = ae_latin_language
+	
+	color = ae_map_roman
+	
+	tags = { north_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_greek = positive
+	    ae_corsi = positive
+	    ae_sardan = positive
+	    ae_punic = enemy
+	}
+
+	culture_groups = {
+		ae_italic_group ae_roman_group ae_hellenic_group
+	}
+}
+
+ae_romano_hispanic = { 
+	language = ae_latin_language
+	
+	color = ae_map_romano_hispanic
+	
+	tags = { north_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_roman = positive
+	    ae_punic = negative
+	}
+
+	culture_groups = {
+		ae_roman_group ae_iberian_group
+	}
+}
+
+ae_romano_gallic = { 
+	language = ae_latin_language
+	
+	color = ae_map_romano_gallic
+	
+	tags = { north_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_roman = positive
+	}
+
+	culture_groups = {
+		ae_roman_group ae_gallic_group
+	}
+}
+
+ae_celtiberian = { 
+	language = ae_celtiberian_language
+	
+	color = ae_map_celtiberian
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_central_gaulish = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_central_gaulish
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_romano_german = { 
+	language = ae_latin_language
+	
+	color = ae_map_romano_german
+	
+	tags = { north_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_roman = positive
+	}
+
+	culture_groups = {
+		ae_roman_group ae_germanic_group
+	}
+}
+
+ae_santones = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_santones
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_pictones = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_pictones
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_sequani = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_sequani
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_helvetii = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_helvetii
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_aremorii = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_aremorii
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_belgae = { 
+	language = ae_gaulish_language
+	
+	color = ae_map_belgae
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_gallic_group
+	}
+}
+
+ae_gallaeci = { 
+	language = ae_gallaeci_language
+	
+	color = ae_map_gallaeci
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_cantabri = { 
+	language = ae_cantabri_language
+	
+	color = ae_map_cantabri
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_lusitani = { 
+	language = ae_lusitani_language
+	
+	color = ae_map_lusitani
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_celtici = { 
+	language = ae_celtici_language
+	
+	color = ae_map_celtici
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_astures = { 
+	language = ae_astures_language
+	
+	color = ae_map_astures 
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_celtic_group ae_iberian_group
+	}
+}
+
+ae_iberic = { 
+	language = ae_iberic_language
+	
+	color = ae_map_iberic
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_iberian_group
+	}
+}
+
+ae_turdetanian = { 
+	language = ae_turdetanian_language
+	
+	color = ae_map_turdetanian
+	
+	tags = { celtic_gfx western_european_gfx european_gfx }
+	
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_iberian_group
+	}
+}
+
+ae_corsi = { 
+	language = ae_latin_language
+	
+	color = map_corsican
+	
+	tags = { south_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_sardan = kindred
+	    ae_greek = positive
+		ae_roman = positive
+	}
+
+	culture_groups = {
+		ae_nuragic_group ae_roman_group
+	}
+}
+
+ae_sardan = { 
+	language = ae_latin_language
+	
+	color = map_sardinian
+	
+	tags = { south_italian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+	    ae_corsi = kindred
+	    ae_greek = positive
+		ae_roman = positive
+	}
+	
+	culture_groups = {
+		ae_nuragic_group ae_roman_group
+	}
+}
+
+ae_greek = { 
+	language = greek_language
+	
+	color = map_BYZ
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+
+	opinions = {
+	    ae_corsi = positive
+	    ae_sardan = positive
+		ae_roman = positive
+	}
+
+	culture_groups = {
+		ae_hellenic_group ae_roman_group
+	}
+}
+
+ae_aquitani = { 
+	language = ae_aquitani_language
+	
+	color = ae_map_aquitani
+	
+	tags = { basque_gfx iberian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_aquitanian_group
+	}
+}
+
+ae_vascones = { 
+	language = ae_vasconic_language
+	
+	color = ae_map_vascones
+	
+	tags = { basque_gfx iberian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+
+	}
+
+	culture_groups = {
+		ae_aquitanian_group ae_iberian_group
+	}
+}
+
+ae_punic = { 
+	language = ae_punic_language
+	
+	color = ae_map_punic
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+
+	opinions = {
+	    ae_romanyoti = positive
+	    ae_roman = enemy
+	}
+
+	culture_groups = {
+		ae_levantine_group
+	}
+}
+
+ae_romanyoti = {
+	language = greek_language # Romanyoti
+	
+	color = map_romanyoti
+	
+	tags = { jewish_gfx greek_gfx east_mediterranean_gfx mediterranean_gfx european_gfx }
+
+	opinions = {
+	    ae_greek = positive
+		ae_roman = negative
+	}	
+	
+	culture_groups = {
+		jewish_group ae_roman_group
+	}
+
+	use_patronym = yes
+}
